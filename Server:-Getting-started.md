@@ -1,16 +1,14 @@
-## Server: Getting started
-
-### Setup database
+## Setup database
 Please setup a MariaDB (or MySQL) server and create an empty database.
 
-### Setup server
-#### Download and build
+## Setup server
+### Download and build
 To download and build the server and the dashboard, please use the install script:
 ```
 curl https://raw.githubusercontent.com/SalvatorBackup/salvator/master/install-server.sh | sh
 ```
 
-#### Configure and start
+### Configure and start
 Salvator's configuration is made by setting environment variables and then run the following command:
 ```
 npm start
