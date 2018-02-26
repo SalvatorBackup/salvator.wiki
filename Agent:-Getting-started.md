@@ -16,4 +16,4 @@ Optionally, you can configure on which port the agent should run by setting the 
 HTTP_PORT=4269 npm start
 ```
 
-When it starts, a token will be automatically generated. Keep it in mind to connect your agent to the server.
+When it starts, a token will be generated. Keep it in mind to connect your agent to the server.
