@@ -1,11 +1,10 @@
-## Agent: Getting started
-### Download
+## Download
 To download and start an agent on a new host, use the following command:
 ```
 https://raw.githubusercontent.com/SalvatorBackup/salvator/master/install-agent.sh | sh
 ```
 
-### Run the agent
+## Run the agent
 To run the agent, use following command in the root directory:
 ```
 npm start
