@@ -23,6 +23,7 @@ The available configuration variables are:
 * DB_NAME: database name (default `salvator`)
 * BACKUP_DIR: where to store all backups (default is a `backups` folder in root directory)
 * DASHBOARD_PASSWORD: password to access to the dashboard (default is `SalvatorFTW`)
+* SESS_SECRET: secret used to sign cookie (default is `keyboard cat`)
 
 For example, the command:
 ```
